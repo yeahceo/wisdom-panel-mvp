@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wisdom Panel</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <nav class="topbar" aria-label="앱 내비게이션">
+        <div class="nav-pill">
+          <a href="/" aria-current="page">Home</a>
+          <a href="#result">Report</a>
+          <a href="#status">Sources</a>
+        </div>
+        <div class="logo-mark" aria-label="Wisdom Panel">Wisdom Panel</div>
+        <div class="nav-actions">
+          <button id="rebuildBtn" class="icon-btn" title="지식 새로 읽기" type="button">↻</button>
+        </div>
+      </nav>
+      <section class="workspace">
+        <aside class="input-pane">
+          <div class="brand-row">
+            <div>
+              <p class="eyebrow">Wisdom Panel</p>
+              <h1>What We Test</h1>
+            </div>
+          </div>
+
+          <form id="debateForm" class="form">
+            <label>
+              <span>아이디어</span>
+              <textarea id="idea" name="idea" rows="6">1인 사업가가 상품 출시 전에 한국인 가상 고객 페르소나와 토론해서 가격, 광고 문구, 구매 장벽을 검증하는 AI 리포트 서비스</textarea>
+            </label>
+
+            <div class="grid-2">
+              <label>
+                <span>타깃</span>
+                <input id="audience" name="audience" value="콘텐츠와 지식상품을 파는 1인 사업가" />
+              </label>
+              <label>
+                <span>가격</span>
+                <input id="price" name="price" value="월 29,000원 또는 리포트 1회 9,900원" />
+              </label>
+            </div>
+
+            <div class="grid-2">
+              <label>
+                <span>채널</span>
+                <input id="channel" name="channel" value="인스타그램, 블로그, 커뮤니티" />
+              </label>
+              <label>
+                <span>목표</span>
+                <input id="goal" name="goal" value="첫 유료 고객 10명 검증" />
+              </label>
+            </div>
+
+            <label>
+              <span>패널 수</span>
+              <input id="personaCount" name="personaCount" type="range" min="3" max="8" value="6" />
+            </label>
+
+            <button class="primary" type="submit">토론 실행 ↘</button>
+          </form>
+
+          <div class="status" id="status">지식 인덱스 확인 중</div>
+        </aside>
+
+        <section class="result-pane" id="result">
+          <div class="empty-state">
+            <h2>아이디어를 넣고 실행하세요</h2>
+            <p>네가 모은 지식을 기준으로 가상 고객 패널이 구매 이유와 망설임을 나눕니다.</p>
+          </div>
+        </section>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

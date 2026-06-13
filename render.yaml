@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: wisdom-panel-mvp
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: WISDOM_PANEL_PERSONA_CACHE_MIN
+        value: "300"
