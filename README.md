@@ -2,6 +2,10 @@
 
 1인 사업가의 아이디어를 네 지식 자료와 가상 고객 패널로 검증하는 로컬 MVP입니다.
 
+GitHub: https://github.com/yeahceo/wisdom-panel-mvp
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/yeahceo/wisdom-panel-mvp)
+
 ## 실행
 
 ```powershell
